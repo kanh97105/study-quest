@@ -10,84 +10,30 @@
       <h1 id="team-title">Đội ngũ thực hiện</h1>
       <p>Các Admin đóng góp gồm:</p>
     </div>
-  <div class="team-panel">
-  <div class="team-equation"
-       aria-label="Phương trình bậc hai y bằng ax bình phương cộng bx cộng c">
-    y = ax<sup>2</sup> + bx + c
-  </div>
-
- <ul class="team-list">
-  <li class="team-member">
-    <div class="team-member-heading">
-      <strong class="member-admin-1">I. – Ngô Kim Ngân</strong>
-      <img class="team-signature"
-           src="{{ url_for('static', filename='images/signature/ngo-kim-ngan.png') }}"
-           alt="Chữ ký Ngô Kim Ngân">
+    <div class="team-panel">
+      <h2 class="team-table-title">Bảng phân công nhiệm vụ Admin</h2>
+      <div class="team-table-wrap">
+        <table class="team-table">
+          <thead>
+            <tr>
+              <th>Thứ tự admin</th>
+              <th>Tên</th>
+              <th>Công việc</th>
+              <th>Chữ ký</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="team-row-1"><td>1</td><td><strong>Ngô Kim Ngân</strong></td><td>Project Leader + System Design</td><td><img class="team-signature" src="{{ url_for('static', filename='images/signature/ngo-kim-ngan.png') }}" alt="Chữ ký Ngô Kim Ngân"></td></tr>
+            <tr class="team-row-2"><td>2</td><td><strong>Đặng Huỳnh Thảo Nhi</strong></td><td>Backend + Database</td><td><img class="team-signature" src="{{ url_for('static', filename='images/signature/dang-huynh-thao-nhi.png') }}" alt="Chữ ký Đặng Huỳnh Thảo Nhi"></td></tr>
+            <tr class="team-row-3"><td>3</td><td><strong>Nguyễn Trần Gia Mỹ</strong></td><td>Smart Exam Planner</td><td><img class="team-signature" src="{{ url_for('static', filename='images/signature/nguyen-tran-gia-my.png') }}" alt="Chữ ký Nguyễn Trần Gia Mỹ"></td></tr>
+            <tr class="team-row-4"><td>4</td><td><strong>Quách Hồ Cát Tiên</strong></td><td>Quiz System</td><td><img class="team-signature" src="{{ url_for('static', filename='images/signature/quach-ho-cat-tien.png') }}" alt="Chữ ký Quách Hồ Cát Tiên"></td></tr>
+            <tr class="team-row-5"><td>5</td><td><strong>Khưu Bảo Châu</strong></td><td>Smart Learning Hub + Library</td><td><img class="team-signature" src="{{ url_for('static', filename='images/signature/khuu-bao-chau.png') }}" alt="Chữ ký Khưu Bảo Châu"></td></tr>
+            <tr class="team-row-6"><td>6</td><td><strong>Huỳnh Nhật Huy</strong></td><td>Frontend + UI/UX</td><td><img class="team-signature" src="{{ url_for('static', filename='images/signature/huynh-nhat-huy.png') }}" alt="Chữ ký Huỳnh Nhật Huy"></td></tr>
+            <tr class="team-row-7"><td>7</td><td><strong>Nguyễn Thành Hậu</strong></td><td>RPG + Security + Testing</td><td><img class="team-signature" src="{{ url_for('static', filename='images/signature/nguyen-thanh-hau.png') }}" alt="Chữ ký Nguyễn Thành Hậu"></td></tr>
+          </tbody>
+        </table>
+      </div>
     </div>
-    <span>Project Leader + System Design</span>
-  </li>
-
-  <li class="team-member">
-    <div class="team-member-heading">
-      <strong class="member-admin-2">II. – Đặng Huỳnh Thảo Nhi</strong>
-      <img class="team-signature"
-           src="{{ url_for('static', filename='images/signature/dang-huynh-thao-nhi.png') }}"
-           alt="Chữ ký Đặng Huỳnh Thảo Nhi">
-    </div>
-    <span>Backend + Database</span>
-  </li>
-
-  <li class="team-member">
-    <div class="team-member-heading">
-      <strong class="member-admin-3">III. – Nguyễn Trần Gia Mỹ</strong>
-      <img class="team-signature"
-           src="{{ url_for('static', filename='images/signature/nguyen-tran-gia-my.png') }}"
-           alt="Chữ ký Nguyễn Trần Gia Mỹ">
-    </div>
-    <span>Smart Exam Planner</span>
-  </li>
-
-  <li class="team-member">
-    <div class="team-member-heading">
-      <strong class="member-admin-4">IV. – Quách Hồ Cát Tiên</strong>
-      <img class="team-signature"
-           src="{{ url_for('static', filename='images/signature/quach-ho-cat-tien.png') }}"
-           alt="Chữ ký Quách Hồ Cát Tiên">
-    </div>
-    <span>Quiz System</span>
-  </li>
-
-  <li class="team-member">
-    <div class="team-member-heading">
-      <strong class="member-admin-5">V. – Khưu Bảo Châu</strong>
-      <img class="team-signature"
-           src="{{ url_for('static', filename='images/signature/khuu-bao-chau.png') }}"
-           alt="Chữ ký Khưu Bảo Châu">
-    </div>
-    <span>Smart Learning Hub + Library</span>
-  </li>
-
-  <li class="team-member">
-    <div class="team-member-heading">
-      <strong class="member-admin-6">VI. – Huỳnh Nhật Huy</strong>
-      <img class="team-signature"
-           src="{{ url_for('static', filename='images/signature/huynh-nhat-huy.png') }}"
-           alt="Chữ ký Huỳnh Nhật Huy">
-    </div>
-    <span>Frontend + UI/UX</span>
-  </li>
-
-  <li class="team-member">
-    <div class="team-member-heading">
-      <strong class="member-admin-7">VII. – Nguyễn Thành Hậu</strong>
-      <img class="team-signature"
-           src="{{ url_for('static', filename='images/signature/nguyen-thanh-hau.png') }}"
-           alt="Chữ ký Nguyễn Thành Hậu">
-    </div>
-    <span>RPG + Security + Testing</span>
-  </li>
-</ul>
-</div>
   </div>
 </section>
 {% endblock %}
